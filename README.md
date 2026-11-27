@@ -12,7 +12,7 @@ This repository started without an application framework or existing site files.
 
 ## Image assets and backend scope
 
-The founder image supplied in the task is not present as a file in the repository, and this repository has no image-generation or binary-asset pipeline available. The founder area therefore uses a deliberate, labelled neutral placeholder rather than a broken URL or an invented portrait. The page uses a CSS architectural texture instead of claiming to provide unlicensed architectural photography. Add institution-approved image files before replacing these treatments.
+The founder portrait is stored at `images/Parvej Talukdar.jpeg` and used in the founder section. A source copy is also retained in `public/images/`.
 
 No database, authentication provider, mail service, admin application, student-registration system or booking API is configured in the repository. The public page does not simulate those features or claim that a request was recorded. Those capabilities require real service credentials and server-side implementation before they can be enabled.
 
