@@ -128,6 +128,6 @@ if(!f.elements.name.value.trim())bad('name','Please enter your name.');
 var phone=f.phone.value.replace(/[\s-]/g,'');if(!/^(\+?88)?01[3-9]\d{8}$/.test(phone))bad('phone','Please enter a valid Bangladeshi mobile number.');
 if(!/^\S+@\S+\.\S+$/.test(f.email.value.trim()))bad('email','Please enter a valid email.');
 if(!ok)return;var t='Name: '+f.elements.name.value+'\nPhone: '+f.phone.value+'\nEmail: '+f.email.value+'\nProgram: '+f.prog.value+'\n\n'+f.msg.value;
-$('ms').textContent='Opening your email app. If nothing opens, write to parveztalukdarbd@gmail.com.';
-location.href='mailto:parveztalukdarbd@gmail.com?subject='+encodeURIComponent('Program inquiry')+'&body='+encodeURIComponent(t)};
+$('ms').textContent='Opening your email app addressed to both contacts. If nothing opens, write to parveztalukdarbd@gmail.com or 299parvez@mail.com.';
+location.href='mailto:parveztalukdarbd@gmail.com,299parvez@mail.com?subject='+encodeURIComponent('Program inquiry')+'&body='+encodeURIComponent(t)};
 </script></body></html>
